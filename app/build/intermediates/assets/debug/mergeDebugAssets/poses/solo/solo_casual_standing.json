@@ -1,0 +1,23 @@
+{
+  "id": "pose_solo_01",
+  "title": "Casual Standing Model",
+  "category": "solo",
+  "framingHint": "✨ keep the feet close to the bottom frame",
+  "aspectRatio": "4:5",
+  "landmarks": [
+    { "index": 0, "name": "NOSE", "x": 0.50, "y": 0.18, "z": 0.0, "visibility": 0.99 },
+    { "index": 11, "name": "LEFT_SHOULDER", "x": 0.58, "y": 0.28, "z": 0.0, "visibility": 0.99 },
+    { "index": 12, "name": "RIGHT_SHOULDER", "x": 0.42, "y": 0.28, "z": 0.0, "visibility": 0.99 },
+    { "index": 13, "name": "LEFT_ELBOW", "x": 0.62, "y": 0.42, "z": 0.0, "visibility": 0.98 },
+    { "index": 14, "name": "RIGHT_ELBOW", "x": 0.38, "y": 0.42, "z": 0.0, "visibility": 0.98 },
+    { "index": 15, "name": "LEFT_WRIST", "x": 0.59, "y": 0.55, "z": 0.0, "visibility": 0.97 },
+    { "index": 16, "name": "RIGHT_WRIST", "x": 0.41, "y": 0.55, "z": 0.0, "visibility": 0.97 },
+    { "index": 23, "name": "LEFT_HIP", "x": 0.55, "y": 0.52, "z": 0.0, "visibility": 0.99 },
+    { "index": 24, "name": "RIGHT_HIP", "x": 0.45, "y": 0.52, "z": 0.0, "visibility": 0.99 },
+    { "index": 25, "name": "LEFT_KNEE", "x": 0.56, "y": 0.72, "z": 0.0, "visibility": 0.98 },
+    { "index": 26, "name": "RIGHT_KNEE", "x": 0.44, "y": 0.72, "z": 0.0, "visibility": 0.98 },
+    { "index": 27, "name": "LEFT_ANKLE", "x": 0.57, "y": 0.92, "z": 0.0, "visibility": 0.99 },
+    { "index": 28, "name": "RIGHT_ANKLE", "x": 0.43, "y": 0.92, "z": 0.0, "visibility": 0.99 }
+  ],
+  "vectorSvgPath": "M 50 18 Q 42 28 42 42 T 41 55 M 50 18 Q 58 28 62 42 T 59 55 M 42 28 L 58 28 L 55 52 L 45 52 Z M 45 52 L 44 72 L 43 92 M 55 52 L 56 72 L 57 92"
+}

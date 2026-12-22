@@ -1,0 +1,12 @@
+{
+  "id": "pose_couples_01",
+  "title": "Side by Side Walk",
+  "category": "couples",
+  "framingHint": "✨ stand close, arms lightly linked",
+  "aspectRatio": "4:5",
+  "landmarks": [
+    { "index": 0, "name": "NOSE_P1", "x": 0.38, "y": 0.22, "z": 0.0, "visibility": 0.99 },
+    { "index": 1, "name": "NOSE_P2", "x": 0.62, "y": 0.20, "z": 0.0, "visibility": 0.99 }
+  ],
+  "vectorSvgPath": "M 38 22 L 38 45 L 35 70 M 62 20 L 62 43 L 65 68"
+}

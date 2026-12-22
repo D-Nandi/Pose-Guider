@@ -1,0 +1,19 @@
+{
+  "id": "pose_cafe_01",
+  "title": "Cafe Chill & Drink",
+  "category": "cafe",
+  "framingHint": "✨ rest chin on hand, hold cup with other hand",
+  "aspectRatio": "9:16",
+  "landmarks": [
+    { "index": 0, "name": "NOSE", "x": 0.45, "y": 0.35, "z": 0.0, "visibility": 0.99 },
+    { "index": 11, "name": "LEFT_SHOULDER", "x": 0.58, "y": 0.45, "z": 0.0, "visibility": 0.99 },
+    { "index": 12, "name": "RIGHT_SHOULDER", "x": 0.35, "y": 0.44, "z": 0.0, "visibility": 0.99 },
+    { "index": 13, "name": "LEFT_ELBOW", "x": 0.62, "y": 0.58, "z": 0.0, "visibility": 0.98 },
+    { "index": 14, "name": "RIGHT_ELBOW", "x": 0.30, "y": 0.52, "z": 0.0, "visibility": 0.98 },
+    { "index": 15, "name": "LEFT_WRIST", "x": 0.52, "y": 0.65, "z": 0.0, "visibility": 0.97 },
+    { "index": 16, "name": "RIGHT_WRIST", "x": 0.40, "y": 0.38, "z": 0.0, "visibility": 0.97 },
+    { "index": 23, "name": "LEFT_HIP", "x": 0.55, "y": 0.70, "z": 0.0, "visibility": 0.99 },
+    { "index": 24, "name": "RIGHT_HIP", "x": 0.38, "y": 0.70, "z": 0.0, "visibility": 0.99 }
+  ],
+  "vectorSvgPath": "M 45 35 Q 35 44 30 52 T 40 38 M 45 35 Q 58 45 62 58 T 52 65"
+}

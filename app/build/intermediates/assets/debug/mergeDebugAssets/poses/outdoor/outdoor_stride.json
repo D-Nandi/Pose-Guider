@@ -1,0 +1,11 @@
+{
+  "id": "pose_outdoor_01",
+  "title": "Outdoor Casual Stride",
+  "category": "outdoor",
+  "framingHint": "✨ natural mid-step walking posture",
+  "aspectRatio": "9:16",
+  "landmarks": [
+    { "index": 0, "name": "NOSE", "x": 0.50, "y": 0.20, "z": 0.0, "visibility": 0.99 }
+  ],
+  "vectorSvgPath": "M 50 20 L 50 48 L 42 75 L 38 92 M 50 48 L 58 73 L 62 90"
+}
