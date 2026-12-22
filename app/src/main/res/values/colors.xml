@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Blush Theme Colors -->
+    <color name="primary_pink">#FF2D7A</color>
+    <color name="primary_pink_dark">#E02068</color>
+    <color name="blush_background">#FFF3F6</color>
+    <color name="card_border">#FFE1EA</color>
+    <color name="text_dark_burgundy">#2D121B</color>
+    <color name="text_muted_plum">#8C707B</color>
+
+    <!-- Camera Dark Theme Colors -->
+    <color name="camera_obsidian">#0E0B12</color>
+    <color name="camera_panel_glass">#B81A141F</color>
+    <color name="neon_outline_pink">#FF337F</color>
+    <color name="neon_lock_green">#00E676</color>
+</resources>

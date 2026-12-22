@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Live CameraX Viewfinder and Image Capture -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="true" />
+
+    <!-- Haptic feedback on Pose Alignment Lock (>=85% match) -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- 
+      NOTE: Zero network and zero external storage permissions!
+      - INTERNET is intentionally omitted ($0 infrastructure, 100% offline & private).
+      - READ_MEDIA_IMAGES is NOT needed: Android PhotoPicker operates without permissions.
+      - WRITE_EXTERNAL_STORAGE is NOT needed: MediaStore scoped storage writes to Pictures/PoseCamera.
+    -->
+
+    <application
+        android:name=".PoseGuiderApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PoseGuider">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:theme="@style/Theme.PoseGuider">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

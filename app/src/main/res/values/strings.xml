@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PoseGuider</string>
+
+    <!-- Home & Library Screen -->
+    <string name="home_hero_title">✨ Frame Your Moment ✨</string>
+    <string name="home_hero_subtitle">pick your vibe &amp; step in</string>
+    <string name="category_solo_title">Solo Studio</string>
+    <string name="category_solo_subtitle">standout portraits, effortlessly</string>
+    <string name="category_couples_title">Couple &amp; BFF</string>
+    <string name="category_couples_subtitle">couples, besties &amp; duo moments</string>
+    <string name="category_group_title">Crew &amp; Squad</string>
+    <string name="category_group_subtitle">natural group compositions</string>
+    <string name="home_section_features">✨ craft the perfect shot ✨</string>
+    <string name="home_section_features_sub">trace · align · glow · capture</string>
+    <string name="feature_photo_guides_title">Photo Guides &amp; Tips ✨</string>
+    <string name="feature_photo_guides_sub">photography, lighting &amp; modeling tips</string>
+    <string name="feature_filter_studio_title">Filter Studio</string>
+    <string name="feature_filter_studio_sub">trending filters, HD clarity &amp; manual edits</string>
+    <string name="badge_new">PRO</string>
+    <string name="badge_studio">NEW</string>
+
+    <!-- Custom Reference Onboarding -->
+    <string name="prepare_pose_title">Trace Your Pose</string>
+    <string name="prepare_outline_toggle">Contour</string>
+    <string name="prepare_subject_found">Silhouette Locked In!</string>
+    <string name="prepare_subject_hint">Toggle Contour to preview your guide in the viewfinder.</string>
+    <string name="btn_refine_subject">Fine-Tune</string>
+    <string name="btn_skip_looks_good">Use This Guide</string>
+
+    <!-- Camera Viewfinder & Controls -->
+    <string name="mode_photo">Photo</string>
+    <string name="mode_outline">Outline</string>
+    <string name="mode_both">Both</string>
+    <string name="format_post">Post</string>
+    <string name="format_story">Story</string>
+    <string name="type_photo">PHOTO</string>
+    <string name="type_video">VIDEO</string>
+    <string name="guide_hint_feet_frame">✨ Align your posture inside the glowing guide</string>
+    <string name="btn_guide">Guide</string>
+    <string name="btn_reset">reset</string>
+    <string name="btn_cameras">Cameras</string>
+    <string name="zoom_color">Colour</string>
+    <string name="zoom_half">.5x</string>
+    <string name="zoom_one">1x</string>
+    <string name="zoom_two">2x</string>
+    <string name="zoom_three">3x</string>
+
+    <!-- Quick Compare & Review Sheet -->
+    <string name="review_title">Shot Check</string>
+    <string name="slide_to_see_original_pose">Slide to see the original pose</string>
+    <string name="slide_back_to_shot">Slide back to your shot</string>
+    <string name="btn_retake">Shoot Again</string>
+    <string name="btn_save_done">Keep Shot</string>
+    <string name="photo_saved_title">Photo saved to Gallery!</string>
+    <string name="photo_saved_subtitle">Saved in Pictures/PoseCamera</string>
+</resources>

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Frame Your Moment</title>
+<!-- Google Fonts: Plus Jakarta Sans for modern, premium editorial aesthetic -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#14213d',
+              navyDark: '#0b132b',
+              navyMedium: '#1f2d4a',
+              tomato: '#e74732',
+              cream: '#f8f5ef',
+              creamLight: '#fdf9f1',
+              gold: '#f6b834',
+              goldWarm: '#f59e0b'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+<!-- BEGIN: Custom Glass & Flowing Shapes Styling -->
+<style data-purpose="glass-optics">
+    /* Liquid Frosted Glass Cards with authentic light specular reflections */
+    .glass-card {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.35) 50%, rgba(253, 249, 241, 0.45) 100%);
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      border-radius: 28px;
+      box-shadow: 
+        0 18px 36px -8px rgba(20, 33, 61, 0.08),
+        0 4px 14px 0 rgba(20, 33, 61, 0.04),
+        inset 0 2px 4px rgba(255, 255, 255, 0.95),
+        inset 0 -2px 6px rgba(255, 255, 255, 0.4),
+        inset 0 0 16px rgba(255, 255, 255, 0.35);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .glass-card:active {
+      transform: scale(0.985);
+    }
+
+    /* Glossy specular top-edge sheen */
+    .glass-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 10%;
+      right: 10%;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.95), transparent);
+      border-radius: 9999px;
+      pointer-events: none;
+    }
+
+    /* Inner squircle container for icons */
+    .icon-squircle {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 245, 239, 0.65) 100%);
+      box-shadow: 
+        inset 0 2px 4px rgba(255, 255, 255, 1),
+        inset 0 -2px 4px rgba(20, 33, 61, 0.05),
+        0 4px 12px rgba(20, 33, 61, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-radius: 20px;
+    }
+
+    /* Pro tag pill button shine */
+    .pro-badge {
+      background: linear-gradient(135deg, #f0523e 0%, #db3823 100%);
+      box-shadow: 
+        0 2px 6px rgba(231, 71, 50, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.5);
+    }
+
+    /* Red Floating Action Button with spherical liquid glass gloss */
+    .fab-btn {
+      background: radial-gradient(circle at 35% 25%, #ff7360 0%, #e74732 60%, #b82b19 100%);
+      box-shadow: 
+        0 14px 28px -4px rgba(231, 71, 50, 0.48),
+        0 4px 10px rgba(231, 71, 50, 0.2),
+        inset 0 2px 4px rgba(255, 255, 255, 0.55),
+        inset 0 -3px 6px rgba(138, 20, 6, 0.4);
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .fab-btn:active {
+      transform: scale(0.92);
+    }
+  </style>
+<!-- END: Custom Glass & Flowing Shapes Styling -->
+</head>
+<body class="bg-[#e9e6df] text-slate-800 font-sans flex items-center justify-center min-h-screen p-0 m-0 antialiased selection:bg-brand-tomato/20">
+<!-- BEGIN: Phone Simulation Frame -->
+<main class="relative w-full max-w-[430px] h-[100dvh] max-h-[932px] bg-[#f8f5ef] overflow-hidden flex flex-col justify-between shadow-2xl select-none" data-purpose="mobile-viewport">
+<!-- BEGIN: Organic Curved Navy & Gold Background Graphics -->
+<div aria-hidden="true" class="absolute inset-0 pointer-events-none z-0 overflow-hidden">
+<!-- Top Left Dynamic Wave Graphic -->
+<svg class="absolute -top-10 -left-10 w-[280px] h-[240px]" fill="none" viewbox="0 0 280 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M-20 -20 H220 C180 50 140 90 70 140 C20 180 -10 190 -20 200 Z" fill="url(#navyGradTop)"></path>
+<!-- Luminous contour accent curves -->
+<path d="M-10 10 C60 50 130 90 195 40" stroke="rgba(255, 235, 180, 0.45)" stroke-linecap="round" stroke-width="2.5"></path>
+<path d="M-20 60 C50 110 110 150 170 115" stroke="rgba(255, 255, 255, 0.2)" stroke-width="1.5"></path>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="navyGradTop" x1="-20" x2="190" y1="-20" y2="180">
+<stop stop-color="#0b132b"></stop>
+<stop offset="0.55" stop-color="#14213d"></stop>
+<stop offset="1" stop-color="#1f2d4a"></stop>
+</lineargradient>
+</defs>
+</svg>
+<!-- Bottom Right Sweeping Waves Graphic -->
+<svg class="absolute -bottom-8 -right-8 w-[340px] h-[300px]" fill="none" viewbox="0 0 340 300" xmlns="http://www.w3.org/2000/svg">
+<path d="M110 320 C140 240 200 200 280 170 C310 158 335 152 360 150 V320 Z" fill="url(#navyGradBottom)"></path>
+<!-- Delicate luminous golden contour arcs -->
+<path d="M80 320 C125 220 200 175 350 140" stroke="rgba(255, 235, 180, 0.5)" stroke-linecap="round" stroke-width="2"></path>
+<path d="M160 320 C200 250 250 220 360 190" stroke="rgba(255, 255, 255, 0.25)" stroke-width="1.5"></path>
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="navyGradBottom" x1="120" x2="330" y1="320" y2="170">
+<stop stop-color="#0b132b"></stop>
+<stop offset="0.6" stop-color="#14213d"></stop>
+<stop offset="1" stop-color="#243454"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+<!-- END: Organic Curved Navy & Gold Background Graphics -->
+<!-- BEGIN: Top Bar & Notch Area -->
+<header class="relative z-20 w-full px-6 pt-3 pb-1 flex items-center justify-between" data-purpose="status-bar">
+<!-- Digital Clock & Notification dots -->
+<div class="flex items-center space-x-1.5 text-xs font-semibold tracking-tight text-white/95">
+<span class="text-[13px] font-bold tracking-normal drop-shadow-sm">9:52:05</span>
+<span class="w-2.5 h-2.5 rounded-full bg-amber-400 border border-white/40 shadow-sm inline-block ml-1"></span>
+<svg class="w-3.5 h-3.5 opacity-80" fill="currentColor" viewbox="0 0 24 24">
+<path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"></path>
+</svg>
+</div>
+<!-- Android Dynamic Pill Notch -->
+<div class="h-[28px] w-[116px] bg-black rounded-full flex items-center justify-between px-2.5 shadow-md">
+<!-- Tiny landscape preview thumbnail -->
+<div class="w-4 h-4 rounded-full overflow-hidden bg-slate-700 border border-white/20 flex items-center justify-center">
+<svg class="w-3 h-3 text-sky-300" fill="currentColor" viewbox="0 0 20 20">
+<path d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z"></path>
+</svg>
+</div>
+<!-- Right side audio visualizer bar icons -->
+<div class="flex items-center space-x-0.5">
+<span class="w-0.5 h-2 bg-amber-300 rounded-full animate-pulse"></span>
+<span class="w-0.5 h-3.5 bg-amber-400 rounded-full"></span>
+<span class="w-0.5 h-2 bg-amber-300 rounded-full"></span>
+</div>
+</div>
+<!-- Battery, Wifi & Signal Stats -->
+<div class="flex items-center space-x-1.5 text-brand-navy font-semibold text-xs">
+<svg class="w-3.5 h-3.5" fill="currentColor" viewbox="0 0 24 24">
+<path d="M12 4C7.31 4 3.07 5.9 0 8.98L12 21 24 8.98A16.88 16.88 0 0012 4z"></path>
+</svg>
+<svg class="w-3.5 h-3.5" fill="currentColor" viewbox="0 0 24 24">
+<path d="M2 17h2v4H2v-4zm4-5h2v9H6v-9zm4-4h2v13h-2V8zm4-4h2v17h-2V4zm4-2h2v19h-2V2z"></path>
+</svg>
+<!-- iOS/Android Pill Battery indicator -->
+<div class="flex items-center border-[1.5px] border-brand-navy rounded-md px-1 py-0.5 text-[10px] font-black leading-none">
+<span>84</span>
+</div>
+</div>
+</header>
+<!-- END: Top Bar & Notch Area -->
+<!-- BEGIN: Main Content Area -->
+<div class="relative z-10 flex-1 px-5 pt-3 pb-2 flex flex-col justify-between overflow-y-auto no-scrollbar">
+<!-- Header Title Section -->
+<div class="text-center pt-1 pb-3" data-purpose="app-branding">
+<div class="inline-flex items-center justify-center space-x-2">
+<!-- Left Gold Sparkle -->
+<svg class="w-6 h-6 text-brand-gold fill-current drop-shadow-sm" viewbox="0 0 24 24">
+<path d="M12 0L14.7 9.3L24 12L14.7 14.7L12 24L9.3 14.7L0 12L9.3 9.3L12 0Z"></path>
+</svg>
+<h1 class="text-2xl sm:text-[27px] font-extrabold tracking-tight text-brand-navy drop-shadow-sm">
+            Frame Your Moment
+          </h1>
+<!-- Right Gold Sparkle -->
+<svg class="w-6 h-6 text-brand-gold fill-current drop-shadow-sm" viewbox="0 0 24 24">
+<path d="M12 0L14.7 9.3L24 12L14.7 14.7L12 24L9.3 14.7L0 12L9.3 9.3L12 0Z"></path>
+</svg>
+</div>
+<p class="text-brand-navy/70 text-[15px] font-medium tracking-normal mt-1">
+          pick your vibe &amp; step in
+        </p>
+</div>
+<!-- BEGIN: Primary Option Cards Stack -->
+<section aria-label="Pose Categories" class="space-y-3.5 my-auto">
+<!-- Card 1: Solo Studio -->
+<article class="glass-card cursor-pointer p-3.5 flex items-center justify-between" data-purpose="category-solo-studio">
+<div class="flex items-center space-x-3.5">
+<!-- Icon Container -->
+<div class="icon-squircle w-14 h-14 flex items-center justify-center flex-shrink-0 text-brand-navy">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24">
+<path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+</svg>
+</div>
+<!-- Labels -->
+<div class="text-left">
+<h2 class="text-lg font-bold text-brand-navy leading-snug">Solo Studio</h2>
+<p class="text-xs text-brand-navy/65 font-medium leading-relaxed">standout portraits, effortlessly</p>
+</div>
+</div>
+<!-- Red Chevron -->
+<div class="pr-2 text-brand-tomato flex-shrink-0">
+<svg class="w-5 h-5 stroke-[2.8]" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</article>
+<!-- Card 2: Group Photos -->
+<article class="glass-card cursor-pointer p-3.5 flex items-center justify-between" data-purpose="category-group-photos">
+<div class="flex items-center space-x-3.5">
+<!-- Icon Container -->
+<div class="icon-squircle w-14 h-14 flex items-center justify-center flex-shrink-0 text-brand-tomato">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24">
+<path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+</svg>
+</div>
+<!-- Labels -->
+<div class="text-left">
+<h2 class="text-lg font-bold text-brand-navy leading-snug">Group Photos</h2>
+<p class="text-xs text-brand-navy/65 font-medium leading-relaxed">couples, besties &amp; group moments</p>
+</div>
+</div>
+<!-- Red Chevron -->
+<div class="pr-2 text-brand-tomato flex-shrink-0">
+<svg class="w-5 h-5 stroke-[2.8]" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</article>
+<!-- Card 3: Crew & Squad -->
+<article class="glass-card cursor-pointer p-3.5 flex items-center justify-between" data-purpose="category-crew-and-squad">
+<div class="flex items-center space-x-3.5">
+<!-- Icon Container -->
+<div class="icon-squircle w-14 h-14 flex items-center justify-center flex-shrink-0 text-brand-navy">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24">
+<path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"></path>
+</svg>
+</div>
+<!-- Labels -->
+<div class="text-left">
+<h2 class="text-lg font-bold text-brand-navy leading-snug">Crew &amp; Squad</h2>
+<p class="text-xs text-brand-navy/65 font-medium leading-relaxed">natural group compositions</p>
+</div>
+</div>
+<!-- Red Chevron -->
+<div class="pr-2 text-brand-tomato flex-shrink-0">
+<svg class="w-5 h-5 stroke-[2.8]" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</article>
+</section>
+<!-- END: Primary Option Cards Stack -->
+<!-- BEGIN: Mid Section Banner / Divider -->
+<section class="text-center my-1" data-purpose="feature-divider">
+<div class="inline-flex items-center justify-center space-x-2">
+<!-- Sparkle left -->
+<svg class="w-4 h-4 text-brand-gold fill-current" viewbox="0 0 24 24">
+<path d="M12 0L14.7 9.3L24 12L14.7 14.7L12 24L9.3 14.7L0 12L9.3 9.3L12 0Z"></path>
+</svg>
+<span class="text-[17px] font-extrabold text-brand-navy tracking-tight">craft the perfect shot</span>
+<!-- Sparkle right -->
+<svg class="w-4 h-4 text-brand-gold fill-current" viewbox="0 0 24 24">
+<path d="M12 0L14.7 9.3L24 12L14.7 14.7L12 24L9.3 14.7L0 12L9.3 9.3L12 0Z"></path>
+</svg>
+</div>
+<p class="text-xs text-brand-navy/60 font-medium tracking-wide mt-0.5">
+          trace • align • glow • capture
+        </p>
+</section>
+<!-- END: Mid Section Banner / Divider -->
+<!-- BEGIN: Pro Feature Card -->
+<article class="glass-card cursor-pointer p-3.5 flex items-center justify-between mb-2" data-purpose="category-pro-framing-lab">
+<div class="flex items-center space-x-3.5">
+<!-- Icon Container with camera + glowing red sparkle -->
+<div class="icon-squircle w-14 h-14 flex items-center justify-center flex-shrink-0 relative">
+<svg class="w-6 h-6 text-brand-navy fill-current" viewbox="0 0 24 24">
+<path d="M9 2L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"></path>
+</svg>
+<!-- Camera Red Flash Sparkle Accent -->
+<span class="absolute top-2 right-2 flex h-3.5 w-3.5 items-center justify-center">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-tomato opacity-40"></span>
+<svg class="relative w-3.5 h-3.5 text-brand-tomato fill-current" viewbox="0 0 24 24">
+<path d="M12 0L14.7 9.3L24 12L14.7 14.7L12 24L9.3 14.7L0 12L9.3 9.3L12 0Z"></path>
+</svg>
+</span>
+</div>
+<!-- Labels & Pro Pill -->
+<div class="text-left">
+<div class="flex items-center space-x-1.5 flex-wrap">
+<h2 class="text-[17px] font-bold text-brand-navy leading-snug">Smart Framing Lab</h2>
+<svg class="w-3.5 h-3.5 text-brand-gold fill-current" viewbox="0 0 24 24">
+<path d="M12 0L14.7 9.3L24 12L14.7 14.7L12 24L9.3 14.7L0 12L9.3 9.3L12 0Z"></path>
+</svg>
+<!-- Glossy Red PRO Badge -->
+<span class="pro-badge text-[10px] font-black text-white px-2 py-0.5 rounded-full tracking-wider uppercase ml-1">
+                PRO
+              </span>
+</div>
+<p class="text-xs text-brand-navy/65 font-medium leading-relaxed">
+              live silhouettes, custom contours &amp; grid
+            </p>
+</div>
+</div>
+<!-- Red Chevron -->
+<div class="pr-2 text-brand-tomato flex-shrink-0">
+<svg class="w-5 h-5 stroke-[2.8]" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</article>
+<!-- END: Pro Feature Card -->
+</div>
+<!-- END: Main Content Area -->
+<!-- BEGIN: Floating Action Button (FAB) -->
+<!-- Positioned dynamically above gesture home bar -->
+<div class="absolute bottom-7 right-6 z-30" data-purpose="floating-action-button">
+<button aria-label="Add or import photos" class="fab-btn w-14 h-14 rounded-full flex items-center justify-center text-white cursor-pointer outline-none focus:ring-4 focus:ring-brand-tomato/40" type="button">
+<!-- Gallery Photo Add Icon -->
+<svg class="w-6 h-6 fill-current drop-shadow-sm" viewbox="0 0 24 24">
+<path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"></path>
+<!-- Plus symbol on badge -->
+<circle cx="18.5" cy="5.5" fill="#f8f5ef" r="4.5"></circle>
+<path d="M18.5 3.5v4M16.5 5.5h4" stroke="#e74732" stroke-linecap="round" stroke-width="1.8"></path>
+</svg>
+</button>
+</div>
+<!-- END: Floating Action Button (FAB) -->
+<!-- BEGIN: Android Home Gesture Bar Indicator -->
+<footer class="relative z-20 w-full py-2.5 flex justify-center items-center" data-purpose="gesture-indicator">
+<div class="w-36 h-1 bg-slate-500/70 rounded-full"></div>
+</footer>
+<!-- END: Android Home Gesture Bar Indicator -->
+</main>
+<!-- END: Phone Simulation Frame -->
+</body></html>

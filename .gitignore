@@ -1,0 +1,15 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+.kotlin/
+
+# Local IDE / SDK configuration
+local.properties
+.idea/caches/
+.idea/workspace.xml
+.idea/deploymentTargetSelector.xml
+*.iml
+
+# Temporary ADB test artifacts
+.ag-remote/

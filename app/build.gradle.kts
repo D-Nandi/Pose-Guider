@@ -57,6 +57,17 @@ android {
     buildFeatures {
         compose = true
     }
+
+    sourceSets {
+        getByName("main") {
+            val poseResDirs = file("src/main/res-poses")
+                .walkTopDown()
+                .filter { it.isDirectory && it.name == "drawable" }
+                .map { it.parentFile }
+                .toList()
+            res.srcDirs(listOf(file("src/main/res")) + poseResDirs)
+        }
+    }
 }
 
 dependencies {
